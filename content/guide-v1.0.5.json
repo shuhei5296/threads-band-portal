@@ -1,0 +1,189 @@
+{
+  "version": "1.0.5",
+  "updated": "2026-12-30",
+  "roomUrl": "https://www.threads.com/share/BAarNwgiBB/",
+  "zoomUrl": "https://shuhei5296.github.io/band-room-entry-pilot/",
+  "announcements": [
+    {
+      "date": "2027-01-01",
+      "category": "部長より",
+      "title": "部長からの新年のご挨拶",
+      "body": "あけましておめでとうございます！\n\n昨年はThreads吹奏楽部にたくさんの皆さんが集まってくださり、本当にありがとうございました。\n\n今年は、部員同士の交流やパート練習、オンライン合奏など、少しずつ活動を充実させていけたらと思っています。\n\nその第一歩として、公式案内ポータルサイトを開設しました！\n\n2027年も、皆さんと一緒に音楽の輪を広げていきましょう！\n本年もよろしくお願いいたします。\n\nThreads吹奏楽部 部長",
+      "href": ""
+    },
+    {
+      "date": "2027-01-01",
+      "category": "サイト案内",
+      "title": "公式案内ポータルについて",
+      "body": "部室や練習室、活動の案内をひとつにまとめました。このサイトはログイン不要で閲覧できます。参加・申請などはこれまでの運営方法をご利用ください。",
+      "href": ""
+    }
+  ],
+  "parts": [
+    {
+      "group": "木管楽器",
+      "parts": [
+        {
+          "name": "フルート・ピッコロ",
+          "abbr": "Fl.",
+          "url": "https://www.threads.com/@shuhei5296/post/DgaasC5EmmU",
+          "opened": true,
+          "posted": "2026-12-02"
+        },
+        {
+          "name": "クラリネット",
+          "abbr": "Cl.",
+          "url": "https://www.threads.com/@shuhei5296/post/DgXxv9lEmml",
+          "opened": true,
+          "posted": "2026-12-01"
+        },
+        {
+          "name": "サックス",
+          "abbr": "Sax.",
+          "url": "https://www.threads.com/@shuhei5296/post/Dgcg3i_kiLI",
+          "opened": true,
+          "posted": "2026-12-02"
+        },
+        {
+          "name": "オーボエ",
+          "abbr": "Ob.",
+          "url": ""
+        },
+        {
+          "name": "ファゴット",
+          "abbr": "Fg.",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "group": "金管楽器",
+      "parts": [
+        {
+          "name": "トランペット",
+          "abbr": "Tp.",
+          "url": "https://www.threads.com/@shuhei5296/post/Dgo4cH2ErzG",
+          "opened": true,
+          "posted": "2026-12-07"
+        },
+        {
+          "name": "ホルン",
+          "abbr": "Hr.",
+          "url": "https://www.threads.com/@shuhei5296/post/DhF6OAeEszX",
+          "opened": true,
+          "posted": "2026-12-18"
+        },
+        {
+          "name": "トロンボーン",
+          "abbr": "Tb.",
+          "url": "https://www.threads.com/@shuhei5296/post/DhGP1A5Esbs",
+          "opened": true,
+          "posted": "2026-12-19"
+        },
+        {
+          "name": "ユーフォニアム",
+          "abbr": "Euph.",
+          "url": ""
+        },
+        {
+          "name": "チューバ",
+          "abbr": "Tuba",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "group": "打楽器・その他",
+      "parts": [
+        {
+          "name": "打楽器",
+          "abbr": "Perc.",
+          "url": ""
+        },
+        {
+          "name": "その他・指揮",
+          "abbr": "Other",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "publicCounts": {
+    "date": "2026-12-30",
+    "total": 538,
+    "groups": [
+      {
+        "name": "フルート・ピッコロ",
+        "count": 81
+      },
+      {
+        "name": "クラリネット系",
+        "count": 75
+      },
+      {
+        "name": "サックス系",
+        "count": 48
+      },
+      {
+        "name": "オーボエ",
+        "count": 15
+      },
+      {
+        "name": "ファゴット",
+        "count": 11
+      },
+      {
+        "name": "トランペット・コルネット",
+        "count": 64
+      },
+      {
+        "name": "ホルン",
+        "count": 36
+      },
+      {
+        "name": "トロンボーン",
+        "count": 36
+      },
+      {
+        "name": "ユーフォニアム",
+        "count": 27
+      },
+      {
+        "name": "チューバ",
+        "count": 14
+      },
+      {
+        "name": "パーカッション",
+        "count": 55
+      },
+      {
+        "name": "ピアノ",
+        "count": 5
+      },
+      {
+        "name": "コントラバス・ベース",
+        "count": 8
+      },
+      {
+        "name": "その他（少人数区分含む）",
+        "count": 19
+      },
+      {
+        "name": "観客・応援",
+        "count": 10
+      },
+      {
+        "name": "確認中",
+        "count": 34
+      }
+    ]
+  },
+  "partGuideUrl": "https://www.threads.com/@shuhei5296/post/Dg2vo-JkuIS",
+  "usageNotice": [
+    "本サイトはThreads吹奏楽部の情報案内専用サイトです。",
+    "閲覧にログインや個人情報の入力は必要ありません。",
+    "名簿登録・訂正・Zoom部室の入室認証は、従来の仕組みをご利用ください。",
+    "楽器別人数は集計時点の情報であり、実際の人数と異なる場合があります。",
+    "部員の個人情報は本サイトに掲載しません。"
+  ]
+}
