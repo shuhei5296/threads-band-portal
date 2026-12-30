@@ -18,7 +18,26 @@ const publicCounts=d.publicCounts;
 if(publicCounts && (!Number.isInteger(publicCounts.total)||publicCounts.groups.some(g=>!Number.isInteger(g.count)||g.count<5)||publicCounts.groups.reduce((n,g)=>n+g.count,0)!==publicCounts.total))throw Error('Invalid public aggregate');
 const counts=publicCounts ? `<div class="count-summary"><div><p>名簿登録人数</p><div class="count-total"><strong>${esc(publicCounts.total)}</strong><span>名</span></div></div><p class="count-date">${date(publicCounts.date)} 取得</p></div><p class="count-note">主担当パートで1人1件を集計。辞退者を除き、確認中・休止中なども含みます。現役演奏者のみの人数ではありません。</p><div class="count-list">${publicCounts.groups.map(g=>`<div><strong>${esc(g.name)}</strong><span>${esc(g.count)}人</span></div>`).join('')}</div><p class="count-note">5人未満の区分はその他にまとめています。個人名・名簿は掲載しません。</p>` : '<p>公開用の集計が準備でき次第、このページでお知らせします。個人名や名簿は掲載しません。</p>';
 const page=`<!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="Threads吹奏楽部の案内ポータル。部室やパート練習室、活動のお知らせをまとめて確認できます。"><meta name="theme-color" content="#164b46"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'none'; connect-src 'none'; font-src 'none'; base-uri 'none'; form-action 'none'"><title>Threads吹奏楽部｜公式案内ポータル</title><link rel="stylesheet" href="style-v1.0.5.css"></head>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="Threads吹奏楽部の案内ポータル。部室やパート練習室、活動のお知らせをまとめて確認できます。"><meta name="theme-color" content="#164b46"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; script-src 'sha256-ZfBJ2SBpvqMssZxefmH/EQXux7M2isjWOIMKniKIerg=' https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; font-src 'none'; base-uri 'none'; form-action 'none'"><title>Threads吹奏楽部｜公式案内ポータル</title><link rel="stylesheet" href="style-v1.0.5.css"><script>(() => {
+  const portal = 'https://shuhei5296.github.io/threads-band-portal/';
+  if (location.origin + location.pathname !== portal) return;
+  const test = location.search === '?utm_source=codex&utm_medium=qa&utm_campaign=portal_prelaunch';
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){window.dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MTBYFDJFGR', {
+    page_location: portal + (test ? location.search : ''),
+    page_referrer: '',
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+    send_page_view: false
+  });
+  gtag('event', 'page_view', {send_to: 'G-MTBYFDJFGR', verification: test ? 'prelaunch' : 'normal'});
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-MTBYFDJFGR';
+  document.head.appendChild(tag);
+})();</script></head>
 <body id="top"><a href="#main" class="skip">本文へスキップ</a>
 <header class="header"><div class="header-inner"><a class="brand" href="#top"><span class="logo" aria-hidden="true">♫</span><span><strong>Threads吹奏楽部</strong><small>公式案内ポータル</small></span></a><nav aria-label="ページ内メニュー"><a href="#news">お知らせ</a><a href="#parts">練習室</a><a href="#activity">活動案内</a></nav></div></header>
 <main id="main" class="shell">
