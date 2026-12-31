@@ -3,6 +3,10 @@
   "updated": "2026-12-30",
   "roomUrl": "https://www.threads.com/share/BAarNwgiBB/",
   "zoomUrl": "https://shuhei5296.github.io/band-room-entry-pilot/",
+  "zoomLive": {
+    "online": false,
+    "part": ""
+  },
   "announcements": [
     {
       "date": "2027-01-01",
