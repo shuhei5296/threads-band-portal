@@ -5,7 +5,8 @@
   "zoomUrl": "https://shuhei5296.github.io/band-room-entry-pilot/",
   "zoomLive": {
     "online": false,
-    "part": ""
+    "part": "",
+    "threadsUrl": ""
   },
   "announcements": [
     {
